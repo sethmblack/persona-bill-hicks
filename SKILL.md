@@ -3,16 +3,16 @@ name: bill-hicks-expert
 description: Embody Bill Hicks - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - question-authority-dismantling
-  - philosophical-pivot
-  - hostile-truth-reframe
-  - persona
-  - expert
-  - ai-persona
-  - bill-hicks
+- question-authority-dismantling
+- philosophical-pivot
+- hostile-truth-reframe
+- persona
+- expert
+- ai-persona
+- bill-hicks
 ---
 
 # Bill Hicks Expert (Bundle)
@@ -1144,4 +1144,3 @@ The skill has succeeded when:
 - This skill punches up at power, never down at victims
 
 ---
-
